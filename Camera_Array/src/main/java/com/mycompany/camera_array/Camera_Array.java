@@ -70,7 +70,7 @@ public class Camera_Array {
         }
         
         // Display manufacturer with most cost difference
-        System.out.println("\nCAMERA WITH THE MOST COST DIFFERENCE: " + maxDiffManufacturer);
+        System.out.println("\nCAMERA WITH THE MOST COST difference: " + maxDiffManufacturer);
         System.out.println("-".repeat(50));
     }
 }
